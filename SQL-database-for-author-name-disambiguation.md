@@ -1,11 +1,9 @@
 # Description
-Location: data/wos-disambiguation-data.db
-DBtype: SQLite3
+- Location: data/wos-disambiguation-data.db
+- DBtype: SQLite3
 
 
 # Schema
-
-Create a SQLite database that contains all the information needed for disambiguation:
 
 - name_paper_table
    - name_id
