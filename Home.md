@@ -7,5 +7,4 @@ Welcome to the WoS-disambiguation wiki!
 # Database
 - data/wos-citation.db
    - table name: data
-      - columns: citing, cited
-
+      - columns: citing (WoS UID), cited (WoS UID)
