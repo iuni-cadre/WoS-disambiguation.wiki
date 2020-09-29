@@ -10,11 +10,8 @@
    - paper_id
    - name_paper_id
    - email address
-   - affiliation
-   - country
-   - city
-   - organization
-   - department
+   - normalized_name
+   - block_id
 
 - name table
    - name_id
