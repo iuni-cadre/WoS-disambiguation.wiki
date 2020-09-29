@@ -34,7 +34,7 @@
   - other features (optional)
 
 - address_table:
-   - UID
+   - paper_id
    - full_address
    - city
    - country
