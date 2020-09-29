@@ -20,6 +20,8 @@
    - first_name
    - last_name
    - normalized_name
+   - short_name ({last_name}_{initial of firstname})
+   - short_name_id
   -  block_id
 
 - block_table
