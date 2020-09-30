@@ -4,6 +4,7 @@ Welcome to the WoS-disambiguation wiki!
 - /gpfs/sciencegenome/WoSjson/WoSedges/citeEdges.csv.gz
 - /gpfs/sciencegenome/WoS-disambiguation/disambiguationBenchmarkLabels.csv
 It contains mappings among Vincent's ground truth, MAG, and Semantic Scholar's paper, author ids.
+
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
 | WoSid                	| WoS Paper ID|
