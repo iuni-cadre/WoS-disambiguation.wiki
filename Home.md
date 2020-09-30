@@ -29,3 +29,6 @@ It contains mappings among Vincent's ground truth, MAG, and Semantic Scholar's p
    - table name: data
       - columns: citing (WoS UID), cited (WoS UID)
 - [data/wos-author-name-disambiguation-data.db](https://github.com/iuni-cadre/WoS-disambiguation/wiki/SQL-database-for-author-name-disambiguation)
+
+# Web of Science Schema
+https://github.com/iuni-cadre/DataPipelineAndProvenanceForCADRE/blob/master/wosParseYan/WOS_TabDelimitedFields.csv
