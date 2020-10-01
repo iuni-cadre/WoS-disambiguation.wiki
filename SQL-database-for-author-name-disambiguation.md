@@ -75,6 +75,12 @@
 | 0   | source | TEXT | 0       |            | 0  |
 | 1   | target | TEXT | 0       |            | 0  |
 
+### grant_table
+| cid |  name  | type | notnull | dflt_value | pk |
+|-----|--------|------|---------|------------|----|
+| 0   | grant_id | TEXT | 0       |            | 0  |
+| 1   | paper_id | TEXT | 0       |            | 0  |
+
 ## Working memo
 sqlite> .header on
 sqlite> .mode column
