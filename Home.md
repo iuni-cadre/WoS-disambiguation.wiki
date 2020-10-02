@@ -2,9 +2,11 @@ Welcome to the WoS-disambiguation wiki!
 
 # Data
 - /gpfs/sciencegenome/WoSjson/WoSedges/citeEdges.csv.gz
-- /gpfs/sciencegenome/WoS-disambiguation/disambiguationBenchmarkLabels.csv
-It contains mappings among Vincent's ground truth, MAG, and Semantic Scholar's paper, author ids.
 
+# Bemchmark Data
+- /gpfs/sciencegenome/WoS-disambiguation/disambiguationBenchmarkLabels.csv
+It contains mappings among Vincent's ground truth, MAG, and Semantic Scholar's paper, author ids. For corresponding versions of MAG and WoS, please use 
+/gpfs/sciencegenome/WoSjson2019/ and /gpfs/sciencegenome/mag-2020-09-01/
 | Column|Description|
 |----------------------	|-------------------------------------------------------------------------------------------------------------------------------------------|
 | WoSid                	| WoS Paper ID|
