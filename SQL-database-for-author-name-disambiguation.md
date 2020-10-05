@@ -1,5 +1,5 @@
 # Description
-- Location: data/wos-disambiguation-data.db
+- LeidenDisambiguation.py creates a subfolder inside the prescribed working directory. In the subfolder, the blocked data are stored as a SQL database with the following tables. 
 - DBtype: SQLite3
 
 
