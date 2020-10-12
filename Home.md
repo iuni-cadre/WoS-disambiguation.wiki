@@ -1,6 +1,7 @@
 Welcome to the WoS-disambiguation wiki!
 
 # Table of contents
+- [Progress](https://github.com/iuni-cadre/WoS-disambiguation/projects)
 - [[List of papers related to author disambiguation]]
 - [[Data]]
 - [[Benchmarks]]
