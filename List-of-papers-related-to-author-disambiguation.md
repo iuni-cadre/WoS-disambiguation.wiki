@@ -1,6 +1,3 @@
-# List of papers related to author disambiguation
-
-
 ## Author disambiguations
 1. Caron, E., & van Eck, N. J. (2014). Large scale author name disambiguation using rule-based scoring and clustering. Proceedings of the Science and Technology Indicators Conference 2014 Leiden “Context Counts: Pathways to Master Big and Little Data,” 79–86.
 
