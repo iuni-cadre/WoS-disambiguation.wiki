@@ -15,4 +15,4 @@ UID dictionary (to be used for random access):
 
 `/gpfs/sciencegenome/WoS-disambiguation/UID2Positions.bgz`
 
-Random access is much faster for local discs.
+Random access is much faster if you copy the data to a local disk.
