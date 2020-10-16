@@ -4,7 +4,7 @@ BGZ is a compressed format that is seekable.
 ## Reading WoS data in BGZ
 Please use the code and guide from:
 
-(https://github.com/filipinascimento/WOS)
+https://github.com/filipinascimento/WOS
 
 ## File location:
 WOS data:
